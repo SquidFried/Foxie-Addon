@@ -43,11 +43,12 @@
         "nope2": "animation.foxie.nope2",
         "fishing": "animation.foxie.fishing",
         "catch": "animation.foxie.catch",
-        "hit": "animation.foxie.hit"
+        "hit": "animation.foxie.hit",
+        "general_controller": "controller.animation.foxie.general"
       },
       "scripts": {
         "animate": [
-          "idle"
+          "general_controller"
         ]
       },
       "render_controllers": [ "controller.render.foxie" ]
