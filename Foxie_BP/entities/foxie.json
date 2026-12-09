@@ -44,6 +44,19 @@
       },
       "minecraft:behavior.random_look_around": {
         "priority": 8
+      },
+      "minecraft:inventory": {
+        "inventory_size": 27,
+        "container_type": "inventory"
+      },
+      "minecraft:behavior.pickup_items": {
+        "priority": 5,
+        "max_dist": 5.0,
+        "goal_radius": 1.5,
+        "speed_multiplier": 1.0,
+        "can_pickup_any_item": true,
+        "pickup_based_on_chance": false,
+        "track_target": true
       }
     }
   }
