@@ -1,0 +1,56 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "foxie:girl",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/foxie/foxie_default",
+        "dress": "textures/entity/foxie/foxie_dress",
+        "mechanic": "textures/entity/foxie/foxie_mechanic",
+        "swimsuit_red": "textures/entity/foxie/foxie_swimsuit_red",
+        "80s": "textures/entity/foxie/foxie_80s",
+        "swimsuit_grey": "textures/entity/foxie/foxie_swimsuit_grey"
+      },
+      "geometry": {
+        "default": "geometry.foxie"
+      },
+      "animations": {
+        "idle": "animation.foxie.idle",
+        "walk": "animation.foxie.walk",
+        "run": "animation.foxie.run",
+        "run_fish": "animation.foxie.run_with_fish",
+        "run_scare": "animation.foxie.run_scared",
+        "run_scare_fish": "animation.foxie.run_with_fish_scared",
+        "scared": "animation.foxie.scared",
+        "jump": "animation.foxie.jump",
+        "sit1": "animation.foxie.sit1",
+        "sit2": "animation.foxie.sit2",
+        "sit3": "animation.foxie.sit3",
+        "dance1": "animation.foxie.dance1",
+        "dance2": "animation.foxie.dance2",
+        "dance3": "animation.foxie.dance3",
+        "dance4": "animation.foxie.dance4",
+        "dance_music": "animation.foxie.dance_music",
+        "sleep": "animation.foxie.sleep",
+        "stretch": "animation.foxie.stretch",
+        "sniff_ground": "animation.foxie.sniff1",
+        "sniff_stand": "animation.foxie.sniff2",
+        "eat": "animation.foxie.eat",
+        "nope1": "animation.foxie.nope1",
+        "nope2": "animation.foxie.nope2",
+        "fishing": "animation.foxie.fishing",
+        "catch": "animation.foxie.catch",
+        "hit": "animation.foxie.hit"
+      },
+      "scripts": {
+        "animate": [
+          "idle"
+        ]
+      },
+      "render_controllers": [ "controller.render.foxie" ]
+    }
+  }
+}
